@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+uwindsor_db/
+data/raw_text/
+*.log
+test_results.txt
